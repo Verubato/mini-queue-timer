@@ -11,9 +11,9 @@ disappears otherwise. It is hidden entirely while inside an instance.
 
 | Item | Value |
 | --- | --- |
-| Version | 1.4.9 |
+| Version | 1.4.10 |
 | Author | Verz |
-| Interface versions (TOC) | 120105, 120100, 16001, 50504, 40402, 38002, 38000, 30405, 30300, 20506, 11509 |
+| Interface versions (TOC) | 120107, 120105, 120100, 16001, 50504, 40402, 38002, 38000, 30405, 30300, 20506, 11509 |
 | Saved variables | MiniQueueTimerDB |
 | Slash commands | /mqt, /miniqueuetimer, /miniqt (all open the settings panel) |
 | Options location | Game options -> AddOns -> MiniQueueTimer |
